@@ -1,6 +1,6 @@
 Package: blme
-Version: 1.0-7
-Date: 2026-01-05
+Version: 1.0-8
+Date: 2026-10-09
 Title: Bayesian Linear Mixed-Effects Models
 Authors@R: c(
   person("Vincent", "Dorie", role = c("aut", "cre"), email = "vdorie@gmail.com", comment = c(ORCID = "0000-0002-9576-3064")),
@@ -16,7 +16,7 @@ License: GPL (>= 2)
 URL: https://github.com/vdorie/blme
 BugReports: https://github.com/vdorie/blme/issues
 NeedsCompilation: no
-Packaged: 2026-01-05 23:54:23 UTC; vdorie
+Packaged: 2026-10-09 15:41:21 UTC; vdorie
 Author: Vincent Dorie [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-9576-3064>),
   Douglas Bates [ctb] (lme4 non-modular functions, ORCID:
@@ -29,4 +29,4 @@ Author: Vincent Dorie [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-4394-9078>)
 Maintainer: Vincent Dorie <vdorie@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-01-10 07:51:49 UTC
+Date/Publication: 2026-10-09 17:30:02 UTC
